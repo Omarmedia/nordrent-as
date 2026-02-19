@@ -1,0 +1,958 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="shortcut icon" href="img/logo.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nordrent AS | Kvalifiserte renholdere for din deg</title>
+  </head>
+  <body>
+    <!-- HEADER SECTION -->
+
+    <header>
+      <div class="u-head">
+        <div class="head-cont">
+          <div class="l-inf">
+            <h2><i class="fa-solid fa-phone"></i>+47 92541177</h2>
+          </div>
+          <div class="r-inf">
+            <h2><i class="fa-solid fa-envelope"></i> kontakt@nordrent.no</h2>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <nav class="navbar">
+          <a href="index.html" class="current">
+            <img src="img/logo.png" class="logo" alt="Khan Trades Logo" />
+          </a>
+          <ul class="nav-menu">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link" id="home">Forside</a>
+            </li>
+            <li class="nav-item">
+              <a href="#tjeneste" class="nav-link" id="services">Tjenesste</a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#omoss" class="nav-link" id="about">Om Oss</a>
+            </li>
+
+            <li class="nav-item darkerr">
+              <a href="#kontakt" class="nav-link" id="contact"
+                >Kontakt oss<i class="fa-solid fa-bars"></i
+              ></a>
+            </li>
+          </ul>
+
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero__bg" aria-hidden="true">
+          <svg
+            class="hero__bg-svg"
+            viewBox="0 0 900 700"
+            preserveAspectRatio="none"
+          >
+            <defs>
+              <!-- Horisontale striper: 2px linje + 14px mellomrom (kan justeres) -->
+              <pattern
+                id="hstripes"
+                width="900"
+                height="16"
+                patternUnits="userSpaceOnUse"
+              >
+                <rect
+                  x="0"
+                  y="0"
+                  width="900"
+                  height="2"
+                  fill="#ffffff"
+                  opacity="0.18"
+                />
+              </pattern>
+              <!-- Selve “blob/keil” formen (høyre, avrundet trekant) -->
+              <clipPath id="stripe-clip" clipPathUnits="objectBoundingBox">
+                <!-- Bruker prosentbasert path for fin skalering -->
+                <path
+                  d="
+          M 1,0.10
+          C 0.82,0.03 0.64,0.02 0.50,0.04
+          C 0.36,0.06 0.24,0.10 0.18,0.16
+          C 0.10,0.24 0.10,0.36 0.18,0.44
+          C 0.28,0.55 0.40,0.59 0.56,0.62
+          C 0.72,0.65 0.88,0.66 1.00,0.64
+          L 1.00,1.00
+          L 0.22,1.00
+          C 0.14,0.96 0.09,0.90 0.08,0.82
+          C 0.06,0.72 0.12,0.64 0.24,0.57
+          C 0.34,0.51 0.46,0.48 0.62,0.46
+          C 0.78,0.44 0.90,0.43 1.00,0.44
+          Z"
+                />
+              </clipPath>
+            </defs>
+
+            <!-- Fyll klippet område med stripe-mønsteret -->
+            <rect
+              x="0"
+              y="0"
+              width="900"
+              height="700"
+              fill="url(#hstripes)"
+              clip-path="url(#stripe-clip)"
+            />
+          </svg>
+        </div>
+        <div class="hero__grid">
+          <!-- Venstre -->
+          <div class="hero__content">
+            <h1 class="hero__title">
+              Spesialist på<br />
+              profesjonelt renhold
+            </h1>
+
+            <p class="hero__lead">
+              Skitne lokaler, støv eller søl? Våre renholdere gjør hjem og
+              kontor skinnende rent – hver eneste dag.
+            </p>
+
+            <p class="hero__sub">
+              Bestill renhold enten på vår nettside eller ring oss direkte.
+            </p>
+
+            <div class="hero__cta">
+              <a class="hero-btn" href="#kontakt">Bestill Renhold</a>
+
+              <div class="callout">
+                <svg
+                  class="callout__icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6.6 10.8c1.2 2.3 3.1 4.2 5.4 5.4l2-2a1 1 0 0 1 1-.25c1.1.36 2.2.55 3.4.55a1 1 0 0 1 1 1v3.2a1 1 0 0 1-1 1C10.6 19.7 4.3 13.4 4.3 5.6a1 1 0 0 1 1-1H8.5a1 1 0 0 1 1 1c0 1.2.19 2.3.55 3.4a1 1 0 0 1-.25 1l-2 2Z"
+                  />
+                </svg>
+                <span class="callout__label">Ring oss:</span>
+                <a class="callout__phone" href="tel:92110059">92541177</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Høyre -->
+          <div class="hero__media">
+            <div class="media-card">
+              <img src="img/dw.png" alt="Renholdere i arbeid" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" id="tjeneste">
+      <div class="container">
+        <div class="benefits-head">
+          <h2>
+            Renholdstjenester
+            <span>Tilpasset dine behov.</span>
+          </h2>
+        </div>
+
+        <div class="benefits-grid">
+          <!-- KORT 1: Flyttevask -->
+          <article
+            class="benefits-card js-service"
+            data-title="Flyttevask"
+            data-img="img/flyt.png"
+            data-desc="Vi gjennomfører flyttevask etter sjekkliste – med fokus på detaljer, hvitevarer og overflater, slik at boligen er klar for overtakelse."
+            data-steps="Kjøkken: skap, fronter, hvitevarer og avtrekk|Bad: dusj, sluk, fliser og sanitær|Alle rom: gulv, lister, dører og brytere|Vinduer (ved avtale): innvendig/utvendig|Sluttsjekk før levering"
+          >
+            <button class="benefits-more" type="button">Les mer</button>
+
+            <div class="benefits-media">
+              <img src="img/flyt.png" alt="Renholder vasker kjøkkenbenk" />
+              <div class="benefits-fade" aria-hidden="true"></div>
+            </div>
+
+            <div class="benefits-body">
+              <h3>Har du behov for flyttevask?</h3>
+
+              <div class="smal">
+                <div class="smal-cont">
+                  <div class="flow-smal"><h5>Sluttrengjøring</h5></div>
+                  <div class="flow-smal"><h5>Hovedrengjøring</h5></div>
+                  <div class="flow-smal"><h5>Totalvask</h5></div>
+                </div>
+              </div>
+
+              <p>
+                Behov for fast vask, flyttevask eller byggvask? Vi skreddersyr
+                renholdet etter dine lokaler og rutiner.
+              </p>
+
+              <a class="benefits-link" href="#kontakt">Bestill flyttevask</a>
+            </div>
+          </article>
+
+          <!-- KORT 2: Trappevask -->
+          <article
+            class="benefits-card js-service"
+            data-title="Trappevask"
+            data-img="img/trapp.png"
+            data-desc="Trappevask med fast rytme og høy standard. Vi tar fellesarealer grundig og konsekvent – for et ryddig og trygt førsteinntrykk."
+            data-steps="Støvsuging av trapper og fellesareal|Mopping med riktig kjemi|Gelender, lister og flater|Inngangssone/matter ved behov|Kvalitetssjekk før vi går"
+          >
+            <button class="benefits-more" type="button">Les mer</button>
+
+            <div class="benefits-media">
+              <img src="img/trapp.png" alt="Trappevask" />
+              <div class="benefits-fade" aria-hidden="true"></div>
+            </div>
+
+            <div class="benefits-body">
+              <h3>Har du behov for trappevask?</h3>
+
+              <div class="smal">
+                <div class="smal-cont">
+                  <div class="flow-smal"><h5>Støvsug &amp; mop</h5></div>
+                  <div class="flow-smal"><h5>Gelender &amp; lister</h5></div>
+                </div>
+              </div>
+
+              <p>
+                Med fast avtale får du forutsigbar pris, kvalitetssikring og
+                faste team som kjenner lokalene dine.
+              </p>
+
+              <a class="benefits-link" href="#kontakt">Bestill renhold</a>
+            </div>
+          </article>
+
+          <!-- KORT 3: Hovedrengjøring -->
+          <article
+            class="benefits-card js-service"
+            data-title="Hovedrengjøring"
+            data-img="img/period.png"
+            data-desc="Planlagt hovedrengjøring som tar det du ikke rekker i hverdagen – dyprens av flater og områder som gir et varig løft i lokalene."
+            data-steps="Planlegging og sjekkliste før oppstart|Grundig vask av flater, lister og dørkarmer|Dyprens av utsatte soner|Støv og smuss i høyder (ved behov)|Sluttkontroll og rapport"
+          >
+            <button class="benefits-more" type="button">Les mer</button>
+
+            <div class="benefits-media">
+              <img src="img/period.png" alt="Hovedrengjøring" />
+              <div class="benefits-fade" aria-hidden="true"></div>
+            </div>
+
+            <div class="benefits-body">
+              <h3>Behov for Regelmessig hovedrengjøring?</h3>
+
+              <div class="smal">
+                <div class="smal-cont">
+                  <div class="flow-smal"><h5>Planlagt vedlikehold</h5></div>
+                  <div class="flow-smal"><h5>Grundig vask</h5></div>
+                </div>
+              </div>
+
+              <p>
+                Ryddige og rene omgivelser gir bedre helse, lavere sykefravær og
+                et profesjonelt førsteinntrykk for kunder og ansatte.
+              </p>
+
+              <a class="benefits-link" href="#kontakt">Bestill renhold</a>
+            </div>
+          </article>
+
+          <!-- KORT 4: Vindusvask -->
+          <article
+            class="benefits-card js-service"
+            data-title="Vindusvask"
+            data-img="img/vindu.png"
+            data-desc="Skinnende rene vinduer – både innvendig og utvendig. Vi bruker riktig utstyr og teknikk for et klart og flekkfritt resultat."
+            data-steps="Vurdering av tilgang og sikkerhet|Vask av glass, karmer og detaljer|Fjerning av merker og flekker|Ettersjekk i riktig lys|Tilpasset intervall ved faste avtaler"
+          >
+            <button class="benefits-more" type="button">Les mer</button>
+
+            <div class="benefits-media">
+              <img src="img/vindu.png" alt="Vindusvask" />
+              <div class="benefits-fade" aria-hidden="true"></div>
+            </div>
+
+            <div class="benefits-body">
+              <h3>Har du behov for vindusvask?</h3>
+
+              <div class="smal">
+                <div class="smal-cont">
+                  <div class="flow-smal"><h5>Planlagt vedlikehold</h5></div>
+                  <div class="flow-smal"><h5>Grundig vask</h5></div>
+                </div>
+              </div>
+
+              <p>
+                Vi leverer skinnende rene vinduer – både innvendig og utvendig.
+                Med profesjonelt utstyr får du et klart og flekkfritt resultat.
+              </p>
+
+              <a class="benefits-link" href="#kontakt">Bestill renhold</a>
+            </div>
+          </article>
+
+          <!-- KORT 5: Kontorvask -->
+          <article
+            class="benefits-card js-service"
+            data-title="Kontorvask"
+            data-img="img/ktor.jpg"
+            data-desc="Et rent kontor skaper trivsel og høyere produktivitet. Vi tilpasser renholdet etter kontorets rutiner og behov – med stabile team og kvalitetskontroll."
+            data-steps="Avtalt frekvens og sjekkliste|Overflater, kjøkken og fellesområder|Tømming av avfall og påfyll ved behov|Gulv: støvsug/mopp etter type|Kvalitetssikring og oppfølging"
+          >
+            <button class="benefits-more" type="button">Les mer</button>
+
+            <div class="benefits-media">
+              <img src="img/ktor.jpg" alt="Kontorvask" />
+              <div class="benefits-fade" aria-hidden="true"></div>
+            </div>
+
+            <div class="benefits-body">
+              <h3>Har du behov for kontorvask?</h3>
+
+              <div class="smal">
+                <div class="smal-cont">
+                  <div class="flow-smal"><h5>Planlagt vedlikehold</h5></div>
+                  <div class="flow-smal"><h5>Grundig vask</h5></div>
+                </div>
+              </div>
+
+              <p>
+                Et rent kontor skaper trivsel og produktivitet. Vi sørger for et
+                sunt og innbydende arbeidsmiljø året rundt.
+              </p>
+
+              <a class="benefits-link" href="#kontakt">Bestill renhold</a>
+            </div>
+          </article>
+
+          <!-- KORT 6: Generell vask -->
+          <article
+            class="benefits-card js-service"
+            data-title="Generell vask"
+            data-img="img/masah.png"
+            data-desc="Fleksibel rengjøring tilpasset dine behov – enten det er faste avtaler eller engangsoppdrag. Vi leverer effektivt, grundig og forutsigbart."
+            data-steps="Kartlegging av behov og omfang|Riktig utstyr og kjemi for overflater|Grundig rengjøring av prioriterte soner|Mulighet for tilvalg (f.eks. dyprens)|Sluttkontroll og oppfølging"
+          >
+            <button class="benefits-more" type="button">Les mer</button>
+
+            <div class="benefits-media">
+              <img src="img/masah.png" alt="Generell vask" />
+              <div class="benefits-fade" aria-hidden="true"></div>
+            </div>
+
+            <div class="benefits-body">
+              <h3>Har du behov for generell vask?</h3>
+
+              <div class="smal">
+                <div class="smal-cont">
+                  <div class="flow-smal"><h5>Sluttrengjøring</h5></div>
+                  <div class="flow-smal"><h5>Hovedrengjøring</h5></div>
+                  <div class="flow-smal"><h5>Totalvask</h5></div>
+                </div>
+              </div>
+
+              <p>
+                Rask og grundig rengjøring tilpasset dine behov. Våre erfarne
+                renholdere sørger for et skinnende resultat – hver gang.
+              </p>
+
+              <a class="benefits-link" href="#kontakt">Bestill renhold</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+     POPUP / MODAL (ADD ONCE)
+     (place right after the section, before </body>)
+========================= -->
+    <div class="service-modal" id="serviceModal" aria-hidden="true">
+      <div class="service-modal__backdrop" data-close></div>
+
+      <div
+        class="service-modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Tjeneste detaljer"
+      >
+        <button
+          class="service-modal__close"
+          type="button"
+          aria-label="Lukk"
+          data-close
+        ></button>
+
+        <div class="service-modal__media">
+          <img id="serviceModalImg" src="" alt="" />
+        </div>
+
+        <div class="service-modal__content">
+          <h3 class="service-modal__title" id="serviceModalTitle"></h3>
+          <p class="service-modal__desc" id="serviceModalDesc"></p>
+
+          <div class="service-modal__box">
+            <h4>Slik utfører vi det</h4>
+            <ul id="serviceModalSteps"></ul>
+          </div>
+
+          <div class="service-modal__actions">
+            <a class="service-modal__cta" href="#kontakt">Kontakt oss</a>
+            <button class="service-modal__ghost" type="button" data-close>
+              Lukk
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="why" id="hvorfor-oss">
+      <div class="container why-wrap">
+        <!-- VENSTRE: collage -->
+        <div class="why-media">
+          <span class="why-spark" aria-hidden="true">✨</span>
+
+          <figure class="why-photo why-photo--big">
+            <img
+              src="img/trapp.png"
+              alt="Renholder med utstyr"
+              loading="lazy"
+            />
+          </figure>
+
+          <figure class="why-photo why-photo--mid">
+            <img src="img/dam.jpeg" alt="Renholdsutstyr" loading="lazy" />
+          </figure>
+
+          <span class="why-icon why-icon--vacuum" aria-hidden="true">🧹</span>
+        </div>
+
+        <!-- HØYRE: tekst -->
+        <div class="why-content">
+          <p class="why-eyebrow">Hvorfor velge oss</p>
+
+          <h2 class="why-title">
+            Renhold du kan stole på <br />
+            hver gang.
+          </h2>
+
+          <p class="why-lead">
+            Vi leverer profesjonelt renhold for hjem og bedrifter med faste
+            rutiner, erfarne medarbeidere og fokus på detaljer.
+          </p>
+
+          <div class="why-features">
+            <div class="why-feature">
+              <span class="why-badge" aria-hidden="true">✅</span>
+              <div>
+                <h3>Erfarne og pålitelige</h3>
+                <p>Faste rutiner, kvalitetssjekk og punktlighet.</p>
+              </div>
+            </div>
+
+            <div class="why-feature">
+              <span class="why-badge" aria-hidden="true">📅</span>
+              <div>
+                <h3>Fleksibel booking</h3>
+                <p>Velg tidspunkt som passer deg – engang eller fast avtale.</p>
+              </div>
+            </div>
+
+            <div class="why-feature">
+              <span class="why-badge" aria-hidden="true">🌿</span>
+              <div>
+                <h3>Skånsomme produkter</h3>
+                <p>Vi bruker effektive og mer miljøvennlige alternativer.</p>
+              </div>
+            </div>
+
+            <div class="why-feature">
+              <span class="why-badge" aria-hidden="true">💳</span>
+              <div>
+                <h3>Forutsigbar pris</h3>
+                <p>Klare avtaler – ingen overraskelser.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-actions">
+            <a class="why-btn why-btn--primary" href="#kontakt"
+              >Få pristilbud</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="d-app">
+      <div class="container-sm">
+        <div class="app-cont">
+          <div class="app-info">
+            <div class="info-down">
+              <h5>Enkel og effektivt</h5>
+              <h1>Bestill renhold fra mobilen din.</h1>
+              <p>
+                Med vår app bestiller du renhold på minutter – se pris med én
+                gang, følg oppdraget live og chat direkte med våre profesjonelle
+                renholdere.
+              </p>
+              <div class="app-down">
+                <div class="apps">
+                  <img src="img/as.png" alt="" />
+                </div>
+                <div class="apps">
+                  <img src="img/ga.png" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="dif-app">
+            <img src="img/app.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-contact">
+      <div class="container">
+        <div class="grid-form">
+          <!-- Venstre: info/kontaktperson -->
+          <div class="form-info">
+            <h2>Trenger du renhold? Kontakt oss!</h2>
+            <h6>
+              Vi dekker alle behov innen bedriftsrenhold fra fast renhold og
+              spesialtjenester til sanitærprodukter og gulvmatteordninger.
+            </h6>
+            <section
+              class="cert-section"
+              aria-label="Sertifisering og prekvalifiseringsordning"
+            >
+              <div class="cert-wrap">
+                <h3 class="cert-title">
+                  Sertifisering og prekvalifiseringsordning
+                </h3>
+
+                <div class="cert-row">
+                  <div class="cert-item cert-item--left">
+                    <img
+                      class="cert-logo cert-logo--startbank"
+                      src="img/og.png"
+                      alt="Godkjent leverandør i StartBANK"
+                    />
+                  </div>
+                </div>
+              </div>
+            </section>
+            <div class="contact-card">
+              <div class="contact-details">
+                <p>
+                  <a href="mailto:info@arkjgroupe.com">kontakt@nordrent.no</a
+                  ><br />
+                  <a href="tel:+47 92541177">+47 92541177 </a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Høyre: skjema -->
+          <div class="form-input" id="kontakt">
+            <form
+              action="https://formsubmit.co/kontakt@nordrent.no"
+              method="POST"
+              enctype="multipart/form-data"
+            >
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">Navn <span>*</span></label>
+                  <input
+                    type="text"
+                    id="fname"
+                    name="fullname"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="fphone">Telefonnummer <span>*</span></label>
+                  <input
+                    type="tel"
+                    id="fphone"
+                    name="phone"
+                    autocomplete="tel"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="femail">E-post <span>*</span></label>
+                  <input
+                    type="email"
+                    id="femail"
+                    name="email"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+
+                <!-- NY: nedtrekksmeny for tjenester -->
+                <div class="form-group">
+                  <label for="service">Velg tjeneste <span>*</span></label>
+                  <select id="service" name="service" required>
+                    <option value="" disabled selected>Velg en tjeneste</option>
+                    <option value="Daglig renhold">Daglig renhold</option>
+                    <option value="Hovedrengjøring">Hovedrengjøring</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="company">Bedriftsnavn</label>
+                <input
+                  type="text"
+                  id="company"
+                  name="company"
+                  autocomplete="organization"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Skriv til oss</label>
+                <textarea
+                  name="subject"
+                  id="subject"
+                  style="height: 200px"
+                  placeholder="Fortell kort hva du trenger hjelp med …"
+                ></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="pdf">Last opp PDF (valgfritt)</label>
+                <input type="file" id="pdf" name="pdf" accept=".pdf" />
+              </div>
+
+              <!-- FormSubmit-innstillinger -->
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+              <input
+                type="hidden"
+                name="_subject"
+                value="Ny henvendelse fra kontaktskjema – Ark J Groupe"
+              />
+              <input
+                type="hidden"
+                name="_next"
+                value="https://khantrades.com/thank-you.html"
+              />
+              <!-- Honeypot mot spam (brukes av FormSubmit) -->
+              <input
+                type="text"
+                name="_honey"
+                style="display: none"
+                tabindex="-1"
+                autocomplete="off"
+              />
+
+              <input type="submit" value="Send melding" />
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer">
+      <div class="container">
+        <div class="footer-row">
+          <div class="footer-col" id="footer">
+            <h4>Nordrent</h4>
+            <ul class="links">
+              <li><a href="index.html">Forside</a></li>
+              <li><a href="#tjenester">Tjeneste</a></li>
+              <li><a href="#omoss">Om oss</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Kontakt</h4>
+            <ul class="links">
+              <li>
+                <a href="mailto:info@arkjgroupe.com">kontakt@Nordrent.no</a>
+              </li>
+              <li><a href="tel:+47 463 99 999">+47 92541177</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Nyhetsbrev</h4>
+            <p></p>
+            <form
+              action="https://formsubmit.co/info@arkjgroupe.com"
+              method="POST"
+              class="newsletter-form"
+            >
+              <input
+                type="email"
+                placeholder="Din e-post"
+                name="email"
+                required
+              />
+              <button type="submit" class="btn-sub">Send</button>
+
+              <!-- Hidden options -->
+              <input type="hidden" name="_captcha" value="false" />
+              <input
+                type="hidden"
+                name="_next"
+                value="https://khantrades.com/thank-you.html"
+              />
+              <input
+                type="hidden"
+                name="_subject"
+                value="New Newsletter Subscriber"
+              />
+            </form>
+          </div>
+        </div>
+
+        <div class="u-foot">
+          <div class="koppirett">
+            <p>Copyright 2026 © Nordrent AS</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      // Eksempel på dynamisk aktiv prikk (bare for demo-formål, ikke ekte slider)
+      const dots = document.querySelectorAll(".dot");
+      dots.forEach((dot, idx) => {
+        dot.addEventListener("click", () => {
+          dots.forEach((d) => d.classList.remove("active"));
+          dot.classList.add("active");
+          document
+            .querySelector(".carousel")
+            .scrollTo({ left: idx * 290, behavior: "smooth" });
+        });
+      });
+    </script>
+
+    <script>
+      (() => {
+        const modal = document.getElementById("serviceModal");
+        const imgEl = document.getElementById("serviceModalImg");
+        const titleEl = document.getElementById("serviceModalTitle");
+        const descEl = document.getElementById("serviceModalDesc");
+        const stepsEl = document.getElementById("serviceModalSteps");
+
+        const openModal = (card) => {
+          const title = card.dataset.title || "";
+          const img = card.dataset.img || "";
+          const desc = card.dataset.desc || "";
+          const steps = (card.dataset.steps || "").split("|").filter(Boolean);
+
+          titleEl.textContent = title;
+          descEl.textContent = desc;
+
+          imgEl.src = img;
+          imgEl.alt = title;
+
+          stepsEl.innerHTML = steps.map((s) => `<li>${s}</li>`).join("");
+
+          modal.classList.add("is-open");
+          modal.setAttribute("aria-hidden", "false");
+          document.documentElement.style.overflow = "hidden";
+        };
+
+        const closeModal = () => {
+          modal.classList.remove("is-open");
+          modal.setAttribute("aria-hidden", "true");
+          document.documentElement.style.overflow = "";
+          imgEl.removeAttribute("src");
+        };
+
+        document.addEventListener("click", (e) => {
+          const btn = e.target.closest(".benefits-more");
+          if (btn) {
+            const card = btn.closest(".js-service");
+            if (card) openModal(card);
+            return;
+          }
+          if (e.target.matches("[data-close]")) closeModal();
+        });
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && modal.classList.contains("is-open")) {
+            closeModal();
+          }
+        });
+      })();
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const items = document.querySelectorAll(".accordion button");
+
+        function toggleAccordion() {
+          const itemToggle = this.getAttribute("aria-expanded");
+
+          items.forEach((item) => item.setAttribute("aria-expanded", "false"));
+
+          if (itemToggle === "false") {
+            this.setAttribute("aria-expanded", "true");
+          }
+        }
+
+        items.forEach((item) =>
+          item.addEventListener("click", toggleAccordion),
+        );
+      });
+    </script>
+
+    <script>
+      (function () {
+        // Init alle accordions på siden
+        const accordions = document.querySelectorAll(".cleaning-faq-accordion");
+
+        accordions.forEach((acc) => {
+          const items = acc.querySelectorAll(".cleaning-faq-item");
+
+          items.forEach((item) => {
+            const head = item.querySelector(".cleaning-faq-head");
+            const body = item.querySelector(".cleaning-faq-body");
+            const icon = item.querySelector(".cleaning-faq-icon");
+
+            // Sett startstate
+            function setInitial() {
+              if (item.classList.contains("open")) {
+                body.style.maxHeight = body.scrollHeight + "px";
+                head.setAttribute("aria-expanded", "true");
+                if (icon) icon.textContent = "+";
+              } else {
+                body.style.maxHeight = "0px";
+                head.setAttribute("aria-expanded", "false");
+                if (icon) icon.textContent = "×";
+              }
+            }
+            setInitial();
+
+            // Lukk alle utenom valgt
+            function closeSiblings(except) {
+              acc
+                .querySelectorAll(".cleaning-faq-item.open")
+                .forEach((other) => {
+                  if (other !== except) {
+                    other.classList.remove("open");
+                    const b = other.querySelector(".cleaning-faq-body");
+                    const h = other.querySelector(".cleaning-faq-head");
+                    const ic = other.querySelector(".cleaning-faq-icon");
+                    if (b) b.style.maxHeight = "0px";
+                    if (h) h.setAttribute("aria-expanded", "false");
+                    if (ic) ic.textContent = "×";
+                  }
+                });
+            }
+
+            // Toggle åpen/lukket
+            function toggleItem() {
+              const isOpen = item.classList.contains("open");
+
+              if (isOpen) {
+                item.classList.remove("open");
+                body.style.maxHeight = "0px";
+                head.setAttribute("aria-expanded", "false");
+                if (icon) icon.textContent = "×";
+              } else {
+                closeSiblings(item);
+                item.classList.add("open");
+                body.style.maxHeight = body.scrollHeight + "px";
+                head.setAttribute("aria-expanded", "true");
+                if (icon) icon.textContent = "+";
+              }
+            }
+
+            head.addEventListener("click", toggleItem);
+            head.addEventListener("keydown", (e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                toggleItem();
+              }
+            });
+          });
+        });
+
+        // Tabs – kun visuell «active»
+        document.querySelectorAll(".cleaning-faq-tab").forEach((tab) => {
+          tab.addEventListener("click", () => {
+            tab.parentElement
+              .querySelectorAll(".cleaning-faq-tab")
+              .forEach((t) => t.classList.remove("active"));
+            tab.classList.add("active");
+          });
+        });
+
+        // Oppdater høyde ved vindusstørrelse-endring
+        window.addEventListener("resize", () => {
+          document
+            .querySelectorAll(".cleaning-faq-item.open .cleaning-faq-body")
+            .forEach((b) => {
+              b.style.maxHeight = b.scrollHeight + "px";
+            });
+        });
+      })();
+
+      //Manu JS
+      const hamburger = document.querySelector(".hamburger");
+      const navMenu = document.querySelector(".nav-menu");
+
+      hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        navMenu.classList.toggle("active");
+      });
+
+      document.querySelectorAll(".nav-link").forEach((n) =>
+        n.addEventListener("click", () => {
+          hamburger.classList.remove("active");
+          navMenu.classList.remove("active");
+        }),
+      );
+    </script>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
